@@ -72,7 +72,7 @@ function getShadcnThemeCSS() {
     --card: oklch(0.145 0 0);
     --card-foreground: oklch(0.985 0 0);
 
-    --popover: oklch(0.145 0 0);
+    --popover: oklch(0.269 0 0);
     --popover-foreground: oklch(0.985 0 0);
 
     --primary: oklch(0.985 0 0);
